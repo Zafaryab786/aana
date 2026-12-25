@@ -1,0 +1,6 @@
+{
+  "name": "aanay.",
+  "description": "Small change. Big thinking. A financial awareness magazine and interactive discovery app.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
